@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Miss-crazy/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0055-jump-game](https://github.com/Miss-crazy/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Miss-crazy/DSA/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Miss-crazy/DSA/tree/master/0057-insert-interval) |
@@ -51,6 +52,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Miss-crazy/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0455-assign-cookies](https://github.com/Miss-crazy/DSA/tree/master/0455-assign-cookies) |
 ## Greedy
 |  |
