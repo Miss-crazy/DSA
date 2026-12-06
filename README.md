@@ -7,6 +7,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Miss-crazy/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/Miss-crazy/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Miss-crazy/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Miss-crazy/DSA/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Miss-crazy/DSA/tree/master/0057-insert-interval) |
@@ -76,6 +77,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Miss-crazy/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Miss-crazy/DSA/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/Miss-crazy/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/Miss-crazy/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -87,4 +89,8 @@
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Miss-crazy/DSA/tree/master/0678-valid-parenthesis-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Miss-crazy/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
