@@ -55,6 +55,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Miss-crazy/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0061-rotate-list](https://github.com/Miss-crazy/DSA/tree/master/0061-rotate-list) |
 | [0189-rotate-array](https://github.com/Miss-crazy/DSA/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/Miss-crazy/DSA/tree/master/0455-assign-cookies) |
 ## Greedy
@@ -102,6 +103,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/Miss-crazy/DSA/tree/master/0061-rotate-list) |
 | [0206-reverse-linked-list](https://github.com/Miss-crazy/DSA/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
