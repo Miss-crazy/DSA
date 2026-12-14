@@ -87,6 +87,7 @@
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Miss-crazy/DSA/tree/master/0155-min-stack) |
 | [0678-valid-parenthesis-string](https://github.com/Miss-crazy/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
 |  |
@@ -125,4 +126,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Miss-crazy/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Miss-crazy/DSA/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
