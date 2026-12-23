@@ -11,6 +11,7 @@
 | [0055-jump-game](https://github.com/Miss-crazy/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Miss-crazy/DSA/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Miss-crazy/DSA/tree/master/0057-insert-interval) |
+| [0119-pascals-triangle-ii](https://github.com/Miss-crazy/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0189-rotate-array](https://github.com/Miss-crazy/DSA/tree/master/0189-rotate-array) |
 | [0435-non-overlapping-intervals](https://github.com/Miss-crazy/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Miss-crazy/DSA/tree/master/0455-assign-cookies) |
@@ -82,6 +83,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Miss-crazy/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Miss-crazy/DSA/tree/master/0055-jump-game) |
+| [0119-pascals-triangle-ii](https://github.com/Miss-crazy/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0435-non-overlapping-intervals](https://github.com/Miss-crazy/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/Miss-crazy/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Stack
