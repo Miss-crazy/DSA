@@ -7,8 +7,8 @@ class Solution {
             List<Integer> row = new ArrayList<>();
             row.add(1);
 
-            for(int j=1;j<res.size();j++){
-                row.add(res.get(j-1) + res.get(j));
+            for(int j=0;j<res.size()-1;j++){
+                row.add(res.get(j) + res.get(j+1));
             }
 
             row.add(1);
