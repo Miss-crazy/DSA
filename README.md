@@ -156,6 +156,7 @@
 |  |
 | ------- |
 | [1164-product-price-at-a-given-date](https://github.com/Miss-crazy/DSA/tree/master/1164-product-price-at-a-given-date) |
+| [1321-restaurant-growth](https://github.com/Miss-crazy/DSA/tree/master/1321-restaurant-growth) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Miss-crazy/DSA/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1341-movie-rating](https://github.com/Miss-crazy/DSA/tree/master/1341-movie-rating) |
 | [1484-group-sold-products-by-the-date](https://github.com/Miss-crazy/DSA/tree/master/1484-group-sold-products-by-the-date) |
