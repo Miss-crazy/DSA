@@ -152,4 +152,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Miss-crazy/DSA/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [1164-product-price-at-a-given-date](https://github.com/Miss-crazy/DSA/tree/master/1164-product-price-at-a-given-date) |
 <!---LeetCode Topics End-->
