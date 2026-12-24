@@ -104,6 +104,7 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Miss-crazy/DSA/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/Miss-crazy/DSA/tree/master/0319-bulb-switcher) |
 ## Linked List
 |  |
 | ------- |
@@ -147,4 +148,8 @@
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/Miss-crazy/DSA/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Miss-crazy/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Miss-crazy/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
