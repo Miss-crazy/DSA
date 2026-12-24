@@ -155,6 +155,7 @@
 ## Database
 |  |
 | ------- |
+| [0585-investments-in-2016](https://github.com/Miss-crazy/DSA/tree/master/0585-investments-in-2016) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Miss-crazy/DSA/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [1164-product-price-at-a-given-date](https://github.com/Miss-crazy/DSA/tree/master/1164-product-price-at-a-given-date) |
 | [1321-restaurant-growth](https://github.com/Miss-crazy/DSA/tree/master/1321-restaurant-growth) |
