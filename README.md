@@ -157,5 +157,6 @@
 | ------- |
 | [1164-product-price-at-a-given-date](https://github.com/Miss-crazy/DSA/tree/master/1164-product-price-at-a-given-date) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Miss-crazy/DSA/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1484-group-sold-products-by-the-date](https://github.com/Miss-crazy/DSA/tree/master/1484-group-sold-products-by-the-date) |
 | [1517-find-users-with-valid-e-mails](https://github.com/Miss-crazy/DSA/tree/master/1517-find-users-with-valid-e-mails) |
 <!---LeetCode Topics End-->
