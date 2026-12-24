@@ -164,4 +164,5 @@
 | [1341-movie-rating](https://github.com/Miss-crazy/DSA/tree/master/1341-movie-rating) |
 | [1484-group-sold-products-by-the-date](https://github.com/Miss-crazy/DSA/tree/master/1484-group-sold-products-by-the-date) |
 | [1517-find-users-with-valid-e-mails](https://github.com/Miss-crazy/DSA/tree/master/1517-find-users-with-valid-e-mails) |
+| [1527-patients-with-a-condition](https://github.com/Miss-crazy/DSA/tree/master/1527-patients-with-a-condition) |
 <!---LeetCode Topics End-->
